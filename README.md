@@ -5,7 +5,7 @@
 > PIR 센서로 사람을 감지하면 가습기 모듈이 자동으로 분무하는 충전식 장치.
 > Arduino Nano 기반으로 센서·릴레이 구동·충전 전원부를 한 보드에 통합 설계했습니다.
 
-<img src="https://github.com/user-attachments/assets/8e9be0fd-151d-4025-951a-4a34b5284713" alt="3D 뒷면" width="45%">
+<img src="https://github.com/user-attachments/assets/8e9be0fd-151d-4025-951a-4a34b5284713" alt="3D 뒷면" width="20%">
 
 ## 개요
 PIR 센서가 사람의 움직임을 감지하면 릴레이가 가습기 모듈을 작동시켜
