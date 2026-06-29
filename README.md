@@ -29,7 +29,7 @@ PIR 센서 사람 감지 → Arduino Nano 신호 처리 →
 
 | 앞면 (3D) | 뒷면 (3D) |
 |:---:|:---:|
-| <img src="https://github.com/user-attachments/assets/2b686f7c-4229-411c-aaba-acb05f96a7a8" alt="3D 앞면" width="100%"> | <img src="https://github.com/user-attachments/assets/8e9be0fd-151d-4025-951a-4a34b5284713" alt="3D 뒷면" width="100%"> |
+|<img src="https://github.com/user-attachments/assets/8e9be0fd-151d-4025-951a-4a34b5284713" alt="3D 뒷면" width="100%">  | <img src="https://github.com/user-attachments/assets/99260edb-0532-4885-8eb2-c5a99553ade2" alt="PCB 레이아웃" width="100%"> | |
 
 ## 설계 과정
 
@@ -39,7 +39,7 @@ PIR 센서 사람 감지 → Arduino Nano 신호 처리 →
 
 | 회로 설계 (Schematic) | PCB 레이아웃 |
 |:---:|:---:|
-| <img src="https://github.com/user-attachments/assets/6a020475-9110-4d93-9f4d-337df9fb611b" alt="스키매틱" width="100%"> | <img src="https://github.com/user-attachments/assets/99260edb-0532-4885-8eb2-c5a99553ade2" alt="PCB 레이아웃" width="100%"> |
+| <img src="https://github.com/user-attachments/assets/6a020475-9110-4d93-9f4d-337df9fb611b" alt="스키매틱" width="100%"> | <img src="https://github.com/user-attachments/assets/2b686f7c-4229-411c-aaba-acb05f96a7a8" alt="3D 앞면" width="100%">
 
 ## 회고
 - 센서 입력 → 릴레이 부하 제어까지 신호/전원 분리 설계 (옵토커플러 적용)
